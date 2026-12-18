@@ -38,6 +38,7 @@ Specialized repositories that focus on key environmental products:
 - [**Fire**](https://github.com/mapbiomas/brazil-fire)
 - [**Soil**](https://github.com/mapbiomas/brazil-soil)
 - [**Water**](https://github.com/mapbiomas/mapbiomas-brazil-water/)
+- [**Carbon**](https://github.com/mapbiomas/mapbiomas-carbon/)
 - [**Antartica**](https://github.com/mapbiomas/Antartica/)
 - [**Climate Risk**](https://github.com/mapbiomas/brazil_climate_risk)
 
